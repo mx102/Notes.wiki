@@ -6,12 +6,12 @@ Use [build_gsl.sh](https://github.com/mx102/Notes/blob/master/iOS/gsl/build_gls.
 
 Add following in gsl/gsl_math.h after line 119 to fix error: 'gsl_finite' is unavailable
 
-#define gsl_finite(x) (isfinite(x))
+`#define gsl_finite(x) (isfinite(x))`
 
 * ### Qt build
 
-./configure -xplatform macx-ios-clang -release -static -static-runtime -nomake examples -nomake tests
+`./configure -xplatform macx-ios-clang -release -static -static-runtime -nomake examples -nomake tests`
 
 * ### Check for bitcode
 
-otool -arch armv7 -l lib.a | grep bitcode
+`otool -arch armv7 -l lib.a | grep bitcode`
