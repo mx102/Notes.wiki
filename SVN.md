@@ -1,3 +1,3 @@
-* ###Commit with all externals
+* ### Commit with all externals
 
 svn commit --include-externals -m "<message>"
