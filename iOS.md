@@ -11,3 +11,7 @@ Add following in gsl/gsl_math.h after line 119 to fix error: 'gsl_finite' is una
 * ### Qt build
 
 ./configure -xplatform macx-ios-clang -release -static -static-runtime -nomake examples -nomake tests
+
+* ### Check for bitcode
+
+otool -arch armv7 -l lib.a | grep bitcode
