@@ -1,4 +1,4 @@
-* **GSL build**
+* ### GSL build
 
 Get [GSL 2.3](ftp://ftp.gnu.org/gnu/gsl/gsl-2.3.tar.gz)
 
@@ -8,3 +8,6 @@ Add following in gsl/gsl_math.h after line 119 to fix error: 'gsl_finite' is una
 
 #define gsl_finite(x) (isfinite(x))
 
+* ### Qt build
+
+./configure -xplatform macx-ios-clang -release -static -static-runtime -nomake examples -nomake tests
